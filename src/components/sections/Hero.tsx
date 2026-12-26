@@ -57,8 +57,8 @@ export function Hero({ hasResume }: { hasResume: boolean }) {
             </span>
           </div>
 
-          <div className="grid gap-12 lg:grid-cols-12 lg:items-end">
-            <div className="lg:col-span-8">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-end">
+            <div className="min-w-0 lg:col-span-8">
               <div data-hero-item>
                 <p className="font-mono text-xs tracking-[0.18em] text-accent-ink uppercase sm:text-sm">
                   Hi, I&apos;m {PROFILE.name}.
@@ -129,7 +129,7 @@ export function Hero({ hasResume }: { hasResume: boolean }) {
             </div>
 
             {/* Asymmetric editorial monogram & technical specification card */}
-            <div data-hero-item className="lg:col-span-4">
+            <div data-hero-item className="min-w-0 lg:col-span-4">
               <aside
                 aria-label="Developer summary card"
                 className="rounded-2xl border border-border-strong bg-bg-card p-6 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1.5"

@@ -21,9 +21,9 @@ export function Projects() {
           />
         </GsapReveal>
 
-        <GsapStaggerGrid className="mt-14 grid auto-rows-fr gap-7 md:grid-cols-2 lg:gap-8">
+        <GsapStaggerGrid className="mt-14 grid grid-cols-1 gap-6 md:auto-rows-fr md:grid-cols-2 lg:gap-8">
           {PROJECTS.map((project) => (
-            <div key={project.slug} data-stagger-card className="h-full">
+            <div key={project.slug} data-stagger-card className="h-full w-full min-w-0">
               <ProjectCard project={project} featured />
             </div>
           ))}

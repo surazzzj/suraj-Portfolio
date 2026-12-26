@@ -10,8 +10,8 @@ export function CreativeSide() {
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <GsapReveal>
-          <div className="grid gap-8 rounded-2xl border border-border-subtle bg-bg-card p-6 sm:p-10 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-7">
+          <div className="grid grid-cols-1 gap-8 rounded-2xl border border-border-subtle bg-bg-card p-5 sm:p-10 lg:grid-cols-12 lg:items-center">
+            <div className="min-w-0 lg:col-span-7">
               <div className="mb-3 flex items-center gap-3 font-mono text-xs tracking-[0.16em] text-text-muted uppercase">
                 <span className="text-accent-ink">05</span>
                 <span className="h-px w-6 bg-border-strong" aria-hidden="true" />
@@ -44,7 +44,7 @@ export function CreativeSide() {
             </div>
 
             {/* Subtle typographic viewfinder frame — zero stock images */}
-            <div className="lg:col-span-5">
+            <div className="min-w-0 lg:col-span-5">
               <div className="relative rounded-xl border border-border-subtle bg-bg-elevated p-5">
                 <div className="flex items-center justify-between font-mono text-[10px] tracking-[0.16em] text-text-muted uppercase">
                   <span>Viewfinder Notes</span>

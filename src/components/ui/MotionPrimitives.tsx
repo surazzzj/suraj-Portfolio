@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { MotionConfig, motion } from "motion/react";
 import { cn } from "@/lib/utils";
 
-const EDITORIAL_EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
+const EDITORIAL_EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
 
 export function PortfolioMotionProvider({ children }: { children: ReactNode }) {
   return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
@@ -49,7 +49,7 @@ export function HeroReveal({
     <motion.div
       initial={{ opacity: 0, y: 16 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.55, delay, ease: EDITORIAL_EASE }}
+      transition={{ duration: 0.85, delay, ease: EDITORIAL_EASE }}
       className={className}
     >
       {children}

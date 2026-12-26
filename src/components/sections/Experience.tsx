@@ -19,11 +19,11 @@ export function Experience() {
           />
         </GsapReveal>
 
-        <GsapStaggerGrid className="mt-14 grid gap-8 lg:grid-cols-2 lg:gap-10">
+        <GsapStaggerGrid className="mt-14 grid grid-cols-1 gap-6 lg:grid-cols-2 lg:gap-10">
           {/* Experience Column */}
           <div
             data-stagger-card
-            className="h-full rounded-2xl border border-border-subtle bg-bg-card p-6 sm:p-8"
+            className="h-full w-full min-w-0 rounded-2xl border border-border-subtle bg-bg-card p-5 sm:p-8"
           >
             <div className="flex items-center gap-3 border-b border-border-subtle pb-4">
               <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border-subtle bg-bg-elevated text-accent-ink">
@@ -83,7 +83,7 @@ export function Experience() {
           {/* Education Column */}
           <div
             data-stagger-card
-            className="h-full rounded-2xl border border-border-subtle bg-bg-card p-6 sm:p-8"
+            className="h-full w-full min-w-0 rounded-2xl border border-border-subtle bg-bg-card p-5 sm:p-8"
           >
             <div className="flex items-center gap-3 border-b border-border-subtle pb-4">
               <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border-subtle bg-bg-elevated text-accent-ink">

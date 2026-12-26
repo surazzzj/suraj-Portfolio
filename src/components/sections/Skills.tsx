@@ -49,7 +49,7 @@ export function Skills() {
           </div>
         </GsapReveal>
 
-        <GsapStaggerGrid className="mt-10 grid gap-7 md:grid-cols-2">
+        <GsapStaggerGrid className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-7">
           {SKILL_CATEGORIES.map((category) => {
             const Icon = categoryIcons[category.id] ?? Code2;
 
@@ -57,7 +57,7 @@ export function Skills() {
               <div
                 key={category.id}
                 data-stagger-card
-                className="flex h-full flex-col justify-between rounded-2xl border border-border-subtle bg-bg-card p-6 transition-colors hover:border-border-strong sm:p-7"
+                className="flex h-full w-full min-w-0 flex-col justify-between rounded-2xl border border-border-subtle bg-bg-card p-5 transition-colors hover:border-border-strong sm:p-7"
               >
                 <div>
                   <div className="flex items-start justify-between gap-4">

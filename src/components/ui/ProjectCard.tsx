@@ -32,9 +32,9 @@ export function ProjectCard({ project, featured = false }: ProjectCardProps) {
       onMouseMove={handleMouseMove}
       onMouseLeave={() => setSpot((prev) => ({ ...prev, active: false }))}
       whileHover={{ y: -5 }}
-      transition={{ duration: 0.38, ease: [0.16, 1, 0.3, 1] }}
+      transition={{ duration: 0.42, ease: [0.16, 1, 0.3, 1] }}
       className={cn(
-        "group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-border-subtle bg-bg-card p-6 transition-colors duration-300 hover:border-border-strong sm:p-7",
+        "group relative flex h-full w-full min-w-0 flex-col justify-between overflow-hidden rounded-2xl border border-border-subtle bg-bg-card p-5 transition-colors duration-300 hover:border-border-strong sm:p-7",
         featured && "lg:col-span-1"
       )}
       style={{ boxShadow: "var(--shadow-card)" }}
@@ -49,12 +49,14 @@ export function ProjectCard({ project, featured = false }: ProjectCardProps) {
         }}
       />
 
-      <div className="relative z-10 flex flex-1 flex-col">
-        <div className="mb-4 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5 font-mono text-xs text-text-muted">
-            <span className="text-accent-ink">{project.index}</span>
-            <span aria-hidden="true">/</span>
-            <span className="truncate">{project.category}</span>
+      <div className="relative z-10 flex min-w-0 flex-1 flex-col">
+        <div className="mb-4 flex min-w-0 items-center justify-between gap-2.5">
+          <div className="flex min-w-0 flex-1 items-center gap-2 font-mono text-[11px] text-text-muted sm:gap-2.5 sm:text-xs">
+            <span className="shrink-0 text-accent-ink">{project.index}</span>
+            <span className="shrink-0" aria-hidden="true">
+              /
+            </span>
+            <span className="min-w-0 truncate">{project.category}</span>
           </div>
           <span className="shrink-0 rounded-full border border-border-subtle bg-bg-elevated px-2.5 py-0.5 font-mono text-[10px] tracking-wider text-text-secondary uppercase">
             {project.filterCategory}
@@ -63,22 +65,22 @@ export function ProjectCard({ project, featured = false }: ProjectCardProps) {
 
         <Link
           href={`/projects/${project.slug}`}
-          className="inline-block w-fit focus-visible:rounded-sm"
+          className="inline-block w-fit max-w-full focus-visible:rounded-sm"
         >
           <h3 className="font-display text-2xl font-semibold tracking-[-0.025em] text-text-primary transition-colors duration-300 group-hover:text-accent-ink sm:text-[1.85rem]">
             {project.title}
           </h3>
         </Link>
 
-        <p className="mt-2.5 line-clamp-3 min-h-[4.35rem] text-sm leading-relaxed text-text-secondary sm:text-[15px]">
+        <p className="mt-2.5 text-sm leading-relaxed text-text-secondary sm:line-clamp-3 sm:min-h-[4.35rem] sm:text-[15px]">
           {project.shortDescription}
         </p>
 
-        <div className="mt-5">
+        <div className="mt-5 w-full min-w-0">
           <Link
             href={`/projects/${project.slug}`}
             aria-label={`Inspect ${project.title} case study`}
-            className="block rounded-xl focus-visible:outline-offset-4"
+            className="block w-full min-w-0 rounded-xl focus-visible:outline-offset-4"
           >
             <ProjectPreview
               variant={project.previewVariant}
@@ -90,7 +92,7 @@ export function ProjectCard({ project, featured = false }: ProjectCardProps) {
         </div>
 
         <ul
-          className="mt-5 flex min-h-[4.25rem] flex-wrap content-start gap-1.5"
+          className="mt-5 flex flex-wrap content-start gap-1.5 sm:min-h-[4.25rem]"
           aria-label={`${project.title} technology stack`}
         >
           {project.techStack.slice(0, 6).map((tech) => (

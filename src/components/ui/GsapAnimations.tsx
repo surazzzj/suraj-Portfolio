@@ -32,13 +32,14 @@ export function GsapHeroStage({
       if (items.length > 0) {
         gsap.fromTo(
           items,
-          { y: 32, opacity: 0 },
+          { y: 40, opacity: 0 },
           {
             y: 0,
             opacity: 1,
-            duration: 1.05,
-            stagger: 0.11,
-            ease: "power4.out",
+            duration: 1.55,
+            delay: 0.12,
+            stagger: 0.18,
+            ease: "expo.out",
             clearProps: "transform",
           }
         );
@@ -93,9 +94,9 @@ export function GsapReveal({
         {
           y: 0,
           opacity: 1,
-          duration: 0.95,
+          duration: 1.15,
           delay,
-          ease: "power4.out",
+          ease: "expo.out",
           clearProps: "transform",
           scrollTrigger: {
             trigger: el,
@@ -137,14 +138,14 @@ export function GsapStaggerGrid({
 
       gsap.fromTo(
         items,
-        { y: 32, opacity: 0, scale: 0.985 },
+        { y: 36, opacity: 0, scale: 0.985 },
         {
           y: 0,
           opacity: 1,
           scale: 1,
-          duration: 0.95,
-          stagger: 0.12,
-          ease: "power4.out",
+          duration: 1.12,
+          stagger: 0.14,
+          ease: "expo.out",
           clearProps: "transform",
           scrollTrigger: {
             trigger: el,
